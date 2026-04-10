@@ -1,0 +1,351 @@
+* {
+  box-sizing: border-box;
+}
+
+body{
+  font-size: 18px;
+  background-color:  hsl(260, 10%, 94%);
+  font-family: [DM Sans];
+}
+
+.create-content-section{
+  background-color: hsl(31, 66%, 93%);
+  width: 160px;
+  height: 280px;
+  margin: 20px;
+  border-radius: 7px;
+}
+
+.create-content-section p{
+  margin: 20px;
+  margin-bottom: 10px;
+  padding-top: 25px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.create-content-section span{
+  color: hsl(256, 67%, 59%);
+  font-style: italic;
+}
+
+.create-content-section img{
+  width: 120px;
+  margin: 10px;
+  padding: 5px;
+}
+
+
+
+.Ai-content{
+  background-color: hsl(39, 100%, 71%);
+  width: 160px;
+  height: 275px;
+  margin: 20px;
+  margin-top: 0px;
+  border-radius: 7px;
+}
+
+.Ai-content p{
+  margin: 20px;
+  padding-top: 15px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.Ai-content img{
+  width: 120px;
+  margin: 10px;
+  margin-top: -8px;
+  margin-right: -10px;
+  padding: 10px;
+}
+
+.faster-growth{
+  background-color: hsl(0, 0%, 100%);
+  width: 180px;
+  height: 170px;
+  margin: 20px;
+  border-radius: 7px;
+}
+
+.faster-growth span{
+  font-size: 40px;
+  font-weight: 600;
+  margin: 5px;
+  padding: 5px;
+}
+
+.faster-growth p{
+  margin: 20px;
+  padding-top: 5px;
+  font-size: 12px;
+}
+
+.faster-growth img{
+  width: 120px;
+  margin: 10px;
+  margin-top: -20px;
+  padding: 10px;
+
+}
+
+.grow-content-section{
+  background-color:  hsl(256, 67%, 59%);
+  width: 380px;
+  height: 170px;
+  margin: 20px;
+  border-radius: 7px;
+  display: flex;
+  margin-left: -5px;
+  justify-content: center;
+
+}
+
+.grow-content-section p{
+  color: hsl(0, 0%, 100%);
+  font-size: 23px;
+  font-weight: 300;
+  margin: 20px;
+  margin-top: 40px;
+  flex: 2;
+}
+
+.grow-content-section img{
+  width: 150px;
+  height: 120px;
+  margin: 10px;
+  margin-top: 25px;
+  margin-left: 20px;
+  flex: 1;
+}
+
+.schedule-post-section{
+  background-color:  hsl(254, 88%, 90%);
+  width: 180px;
+  height: 395px;
+  margin: 20px;
+  margin-left: -2px;
+  border-radius: 7px;
+
+}
+
+.schedule-post-section p{
+  margin: 20px;
+  padding-top: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: -5px;
+}
+
+.schedule-post-section .post{
+  color: hsl(0, 0%, 0%);
+  font-size: 14px;
+  margin-top: -10px;
+  font-weight: 300;
+}
+
+.schedule-post-section img{
+  width: 150px;
+  height: 160px;
+  margin: 10px;
+  margin-top: 20px;
+}
+
+.consistent-section{
+  background-color:  hsl(39, 100%, 71%);
+  width: 180px;
+  height: 180px;
+  margin: 20px;
+  border-radius: 7px;
+  margin-left: -2px;
+}
+
+.consistent-section p{
+  margin: 20px;
+  padding-top: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 0%;
+  margin-left: 30px;
+}
+
+.consistent-section img{
+  width: 120px;
+  height: 52px;
+  margin: 10px;
+  margin-top: -8px;
+  padding: 10px;
+  object-fit: fill;
+  margin-left: 20px;
+  
+}
+
+
+
+.multiple-platform-section{
+  background-color: hsl(0, 0%, 100%);
+  width: 180px;
+  height: 180px;
+  margin: 20px;
+  border-radius: 7px;
+}
+
+.multiple-platform-section p{
+  margin: 20px;
+  padding-top: 0px;
+  margin-top: -20px;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 0%;
+  margin-left: 20px;
+  
+}
+
+.multiple-platform-section img{
+  width: 160px;
+  height:50px ;
+  margin: 10px;
+  padding: 10px;
+}
+
+.social-media-ection{
+  background-color: hsl(256, 67%, 59%);
+  width: 380px;
+  height: 210px;
+  margin: 20px;
+  border-radius: 7px;
+
+}
+
+.social-media-ection p{
+  color: hsl(0, 0%, 100%);
+  font-size: 30px;
+  font-weight: 600;
+  margin: 20px;
+  padding: 30px;
+  text-align: center;
+} 
+.social-media-ection span{
+  color:hsl(39, 100%, 71%);
+  font-family: 'Times New Roman', Times, serif;
+  font-style: romantic;
+}
+
+.social-media-ection img{
+  width: 120px;
+  margin: 10px;
+  margin-top: -50px;
+  padding: 10px;
+  margin-left: 120px;
+}
+
+
+.social-media-ection .review{
+  font-size: 14px;
+  font-weight: 300;
+  margin: 20px;
+  margin-top: -40px;
+  text-align: center;
+}
+
+
+/* STLYE FOR THE WHOLE SECTION*/
+section{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px;
+  padding: 10px;
+}
+
+
+/* STYLES FOR THE GRID*/
+
+.manage-maintain-and-social{
+  display: grid;
+}
+
+.manage-and-maintain-content{
+  display:flex;
+  margin-top: -30px;
+}
+
+
+.left-left-content{
+  display: flex;
+}
+
+
+.down-content{
+  display: flex;
+  margin-top: -20px;
+  margin-right: -25px;
+  margin-top: -30px;
+}
+
+
+
+/* this style is used to put the down-conetnt and the left-left-content together inti grid*/
+
+
+.left-left-content-and-down-content{
+  display: grid;
+}
+
+.right-content{
+  display: grid;
+  margin-right: -15px;
+}
+
+
+
+
+/* Mobile View - Target screens under 768px */
+@media (max-width: 768px) {
+  
+  /* 1. Force the main section into a vertical stack */
+  section, 
+  .left-left-content, 
+  .left-left-content-and-down-content,
+  .manage-maintain-and-social,
+  .manage-and-maintain-content,
+  .down-content,
+  .right-content {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-items: center;
+  }
+
+  /* 2. Remove fixed widths/heights so boxes fit the phone screen */
+  .create-content-section, 
+  .Ai-content, 
+  .faster-growth, 
+  .grow-content-section, 
+  .schedule-post-section, 
+  .consistent-section, 
+  .multiple-platform-section, 
+  .social-media-ection {
+    width: 90% !important; /* Leaves a little gap on the sides */
+    height: auto !important;
+    margin: 10px 0 !important; /* Even spacing between boxes */
+    padding-bottom: 20px;
+  }
+
+  /* 3. Handle images that were being pushed by negative margins */
+  img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px auto !important;
+    display: block;
+  }
+
+  /* 4. Correct the order to match your image */
+  /* If you want "Social Media 10x" at the very top: */
+  .left-left-content-and-down-content {
+    order: -1; 
+  }
+}
